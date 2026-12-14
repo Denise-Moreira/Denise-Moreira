@@ -9,16 +9,7 @@ Estudante de Engenharia de Software pela UniCesumar, com interesse em desenvolve
 
 Tenho interesse em qualidade de software, testes manuais, identificação de falhas e análise de sistemas. Atualmente, estou desenvolvendo meus conhecimentos em programação, lógica computacional e fundamentos de testes de software.
 
-Meu objetivo é transformar conhecimentos acadêmicos em experiência prática e construir uma carreira na área de qualidade de software.
-
----
-
-## 🎓 Formação Acadêmica
-
-- **Curso:** Bacharelado em Engenharia de Software
-- **Instituição:** UniCesumar
-- **Modalidade:** EAD
-- **Situação:** 2º semestre concluído
+Meu objetivo é transformar conhecimentos acadêmicos em experiência prática e construir uma carreira na área de qualidade de software
 
 ---
 
@@ -30,6 +21,12 @@ Meu objetivo é transformar conhecimentos acadêmicos em experiência prática e
 ![GitHub](https://img.shields.io/badge/GitHub-181717?style=for-the-badge&logo=github&logoColor=white)
 
 ---
+## 🎓 Formação Acadêmica
+
+- **Curso:** Bacharelado em Engenharia de Software
+- **Instituição:** UniCesumar
+- **Modalidade:** EAD
+- **Situação:** 2º semestre concluído
 
 ## 🧪 Conhecimentos Técnicos
 
